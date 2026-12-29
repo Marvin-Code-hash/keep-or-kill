@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:"
+    />
+    <title>Keep or kill</title>
+    <style>
+      /*STYLE*/
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Keep or kill</h1>
+        <span id="msg" role="status"></span>
+        <button class="btn" id="mine">Use my ads</button>
+        <input type="file" id="file" accept=".csv,.tsv,.txt,text/csv" tabindex="-1" aria-label="Ads export" />
+      </header>
+      <section id="nugget" aria-live="polite">
+        <p id="big"></p>
+        <p id="sub"><span id="why"></span> <button id="copy"></button></p>
+      </section>
+      <section id="plot">
+        <svg id="svg" role="img"></svg>
+        <label id="target"
+          >Target <span id="unit"></span><input id="t" type="number" min="0" step="any" /><svg
+            viewBox="0 0 8 14"
+            aria-hidden="true"
+          >
+            <path d="M1 5l3-3 3 3M1 9l3 3 3-3" /></svg
+        ></label>
+        <div id="tip" hidden></div>
+      </section>
+      <section id="share"></section>
+      <footer>
+        <p>
+          In Ads Manager, open the Ads tab and export a CSV with amount spent and purchases. End the dates 3
+          days ago. The file stays on your computer.
+        </p>
+        <details>
+          <summary>How it is calculated</summary>
+          <p>
+            Sales fall at random, so a small ad can look awful or brilliant by luck. The two curves show how
+            far luck goes: past them, an ad on the line would do this badly, or this well, less than 1 time in
+            10. The more an ad has spent, the less luck can explain.
+          </p>
+          <p>
+            Kill compares the ad with your target or your account average, whichever is easier. Scale compares
+            it with your target and needs 3 sales. Some verdicts are still luck: watched all the way to 10
+            times the target, about 1 in 4 ads that are exactly on target touch the kill line at some point.
+            Sales are the ones the ad platform claims.
+          </p>
+        </details>
+      </footer>
+    </main>
+    <script id="core">
+      /*CORE*/
+    </script>
+    <script>
+      /*APP*/
+    </script>
+  </body>
+</html>
